@@ -49,18 +49,38 @@ h2 {
   font-size: 2rem;
 }
 
+.skills-categories {
+  display: grid;
+  gap: 25px;
+}
+
+.skill-category {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.category-title {
+  color: #667eea;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
 .skills-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 8px;
 }
 
 .skill-item {
   background: #667eea;
   color: white;
-  padding: 8px 16px;
-  border-radius: 20px;
-  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 500;
 }
 
 .projects-grid {
@@ -84,6 +104,107 @@ h2 {
 .contact p {
   margin-bottom: 10px;
   font-size: 1.1rem;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.experience-item {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.experience-header h3 {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.company-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.company {
+  font-weight: 600;
+  color: #333;
+}
+
+.period {
+  font-weight: 500;
+}
+
+.achievements {
+  list-style: none;
+  padding: 0;
+}
+
+.achievements li {
+  margin-bottom: 8px;
+  padding-left: 15px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.achievements li:before {
+  content: '•';
+  color: #667eea;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.organizations-list,
+.publications-list,
+.awards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.organization-item,
+.publication-item,
+.award-item {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.organization-header h3,
+.publication-item h3,
+.award-item h3 {
+  color: #667eea;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.organization-info,
+.award-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.organization,
+.venue {
+  font-weight: 600;
+  color: #333;
+}
+
+.date {
+  font-weight: 500;
 }
 
 @media (max-width: 768px) {
